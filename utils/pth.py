@@ -1,7 +1,7 @@
 import torch
 
 # 模型路径
-MODEL_PATH = r"../utils/every_indicator_EXP/Anomic_EXP/Lorenz_model.pth"
+MODEL_PATH = r"E:\Network-SDE-Inference\utils\every_indicator_EXP\Anomic_EXP\Lorenz_model.pth"
 
 # 加载模型参数
 state_dict = torch.load(MODEL_PATH, map_location="cpu")

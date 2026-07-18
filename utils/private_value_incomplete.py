@@ -43,9 +43,9 @@ total_epochs = 50
 init_lr = 5e-4
 
 # 路径
-TIME_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100_time_series_csv\Anomic"
-ADJ_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100x100_correlation_matrix\Anomic"
-RESULT_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\every_indicator_EXP\Anomic_EXP"
+TIME_DIR = r"E:\new_data\100_time_series_csv\Anomic"
+ADJ_DIR = r"E:\new_data\100x100_correlation_matrix\Anomic"
+RESULT_DIR = r"E:\Network-SDE-Inference\utils\every_indicator_EXP\Anomic_EXP"
 os.makedirs(RESULT_DIR, exist_ok=True)
 
 # 保存模型

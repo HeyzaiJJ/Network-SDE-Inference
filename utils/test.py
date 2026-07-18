@@ -43,13 +43,13 @@ batch_per_epoch = 156  # 每轮batch数（可调整）
 init_lr = 5e-4  # 初始学习率
 
 # ====================== 保存路径 ======================
-SAVE_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\every_indicator_EXP\Conduction_EXP"
+SAVE_DIR = r"E:\Network-SDE-Inference\utils\every_indicator_EXP\Conduction_EXP"
 os.makedirs(SAVE_DIR, exist_ok=True)
 
 
 # ====================== 1. 读取并处理您的原始数据 [200,100] ======================
 # 读取您的时序数据
-Timeseries = pd.read_csv('../utils/new_data/100_time_series_csv/Conduction/100_bcNGSdwransub-M2046_ses-a2499_task-rest_bold.csv', encoding='utf-8',
+Timeseries = pd.read_csv(r'E:\new_data\100_time_series_csv\Conduction\100_bcNGSdwransub-M2046_ses-a2499_task-rest_bold.csv', encoding='utf-8',
                          header=None)
 # 转换为 [时间步长 × 节点数 × 特征维度] 格式
 timeseries = Timeseries.values.reshape((-1, Num_nodes, Dimension)).astype(np.float32)  # 强制float32
@@ -76,9 +76,7 @@ mapping_data = data[0:-2, :, 0:Dimension]  # t时刻特征
 X = torch.as_tensor(mapping_data, dtype=torch.float32).to(DEVICE)
 y = torch.as_tensor(goal_data, dtype=torch.float32).to(DEVICE)
 
-# %%
 # ====================== 3. 分割训练集/测试集（时序友好分割） ======================
-
 # 先转回CPU分割（sklearn不支持GPU张量），分割后再移回GPU
 X_np = X.cpu().numpy()
 y_np = y.cpu().numpy()
@@ -97,7 +95,7 @@ y_test = torch.tensor(y_test, dtype=torch.float32, device=DEVICE)
 
 # ====================== 4. 读取100×100邻接矩阵并处理 edge_index ======================
 # 读取您处理后的100×100邻接矩阵文件（核心修复：强制裁剪为100×100）
-Adj = pd.read_csv('../utils/new_data/100x100_correlation_matrix/Conduction/100_bcNGSdwransub-M2046_ses-a2499_task-rest_bold.csv', encoding='utf-8', header=None)
+Adj = pd.read_csv(r'E:/new_data/100x100_correlation_matrix/Conduction/100_bcNGSdwransub-M2046_ses-a2499_task-rest_bold.csv', encoding='utf-8', header=None)
 Adj = Adj.values.astype(np.float32)
 # print(f"邻接矩阵形状: {Adj.shape}")
 assert Adj.shape == (100, 100), "邻接矩阵必须是100×100！"

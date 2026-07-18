@@ -5,12 +5,12 @@ from glob import glob
 # =========================
 # 输入根目录
 # =========================
-input_root = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100_time_series_csv"
+input_root = r"E:\new_data\100_time_series_csv"
 
 # =========================
 # 输出根目录
 # =========================
-output_root = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100x100_correlation_matrix"
+output_root = r"E:\new_data\100x100_correlation_matrix"
 
 # 六个类别
 categories = [

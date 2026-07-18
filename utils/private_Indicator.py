@@ -43,9 +43,9 @@ total_epochs = 50
 init_lr = 5e-4
 
 # 路径
-TIME_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100_time_series_csv\Healthy"
-ADJ_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\100x100_correlation_matrix\Healthy"
-RESULT_DIR = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\batch_results_e"
+TIME_DIR = r"E:\new_data\100_time_series_csv\Healthy"
+ADJ_DIR = r"E:\new_data\100x100_correlation_matrix\Healthy"
+RESULT_DIR = r"E:\Network-SDE-Inference\utils\every_indicator_EXP\Healthy_EXP"
 os.makedirs(RESULT_DIR, exist_ok=True)
 
 # 获取全部CSV文件
@@ -271,7 +271,7 @@ for ts_file in timeseries_files:
 
 # 保存总结果
 results_df = pd.DataFrame(all_results)
-save_csv_path = os.path.join(RESULT_DIR,"batch_training_results.csv")
+save_csv_path = os.path.join(RESULT_DIR,"Health_Indicator_results.csv")
 results_df.to_csv(save_csv_path,index=False,encoding='utf-8-sig')
 print("全部文件处理完成")
 print(f"结果已保存到:\n{save_csv_path}")

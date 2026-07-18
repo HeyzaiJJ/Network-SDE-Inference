@@ -2,10 +2,10 @@ import os
 import pandas as pd
 
 # 输入文件夹（txt文件所在位置）
-input_folder = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\400_time_series\Anomic"
+input_folder = r"E:\new_data\400_time_series\Anomic"
 
 # 输出文件夹（csv保存位置）
-output_folder = r"C:\Users\chenzhijia\Desktop\Network-SDE-Inference-main\Network-SDE-Inference_1\utils\new_data\400_time_series_csv\Anomic"
+output_folder = r"E:\new_data\400_time_series_csv\Anomic"
 
 # 如果输出文件夹不存在，则自动创建
 os.makedirs(output_folder, exist_ok=True)

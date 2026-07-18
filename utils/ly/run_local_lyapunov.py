@@ -32,7 +32,7 @@ from compute_fmri_max_lyapunov import (
 # Folder containing your fMRI CSV files.
 # Put all subject CSV files into the "data" folder next to this script, or
 # replace this path with your own local data folder.
-DATA_FOLDER = Path(__file__).with_name("data")
+DATA_FOLDER = Path(__file__).with_name("Anomic")
 
 # File pattern to process. Use "*.csv" for all CSV files in DATA_FOLDER.
 FILE_PATTERN = "*.csv"
@@ -64,7 +64,7 @@ FIT_END = 10
 PCA_COMPONENTS = None
 
 # Output summary CSV containing all files.
-OUTPUT_RESULTS = Path(__file__).with_name("batch_lyapunov_results.csv")
+OUTPUT_RESULTS = Path(__file__).with_name("Anomic_lyapunov_results.csv")
 
 # Optional: save one divergence-curve CSV per input file.
 SAVE_EACH_DIVERGENCE_CURVE = False
