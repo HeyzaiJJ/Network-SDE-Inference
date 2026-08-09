@@ -10,7 +10,7 @@ from matplotlib import pyplot as plt
 import sys
 
 sys.path.append("../Network-SDE-Inference_1/utils")
-import NeuGNN_model
+import NeuGNN_model_EXP
 import Self_func
 import Interaction_func
 from NeuGNN_model import *

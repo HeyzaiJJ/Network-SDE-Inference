@@ -14,7 +14,7 @@ from matplotlib import pyplot as plt
 # 工具库路径
 sys.path.append("../Network-SDE-Inference_1/utils")
 
-from NeuGNN_model import *
+from NeuGNN_model_EXP import *
 from Interaction_func import *
 from torch.optim.lr_scheduler import OneCycleLR
 from torch_geometric.data import Data, DataLoader
